@@ -3,6 +3,7 @@
 태어날 나라와 선택에 따라 한 사람의 일생이 흘러가는 웹 게임의 서버입니다. 게임 "80억분의 1"에서 영감을 받았습니다.
 
 - **서비스**: https://www.nextlife.now
+- **지금 서비스에 쓰는 코드**: https://github.com/msjbkim03-svg/nextlife-backend
 - **프론트엔드 저장소**: https://github.com/msjbkim03-svg/lifeproject-frontend
 
 > **커밋 작성자 안내** — 이 저장소에서 `재영`으로 표시된 커밋은 모두 제가(김민승) 작성했습니다.
